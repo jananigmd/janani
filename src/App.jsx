@@ -6,8 +6,8 @@ import Details from "./details";
 export default function App(){
   return(
     <Routes>
-      <Route path="/" element={<Dashboard/>}/>
-      <Route path="/details" element={<Details/>}/>
+      {/* <Route path="/" element={<Dashboard/>}/> */}
+      <Route path="/" element={<Details/>}/>
     </Routes>
 
   )
